@@ -8,7 +8,7 @@
 
 ## 4. Images
 * Users can upload, view (index and show), and edit images. 
-* * Editing images does not include photomanipulation, such as stickers, drawing or filters
+  * Editing images does not include photomanipulation, such as stickers, drawing or filters
 * Clicking on a photo apparently does nothing at Instagram? Can/Should we change this?
 * Adequate styling
 * Smooth, bug-free navigation
