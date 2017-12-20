@@ -1,1 +1,1 @@
-![mockup](ultragram/design/assets/mockup/Feed.png)
+![mockup](https://raw.githubusercontent.com/jeguberman/ultragram/master/design/assets/mockup/Feed.png)
