@@ -2,16 +2,16 @@ Feed
 ![mockup](https://raw.githubusercontent.com/jeguberman/ultragram/master/design/assets/mockup/Feed.png)
 
 Nav
-![mockup](ultragram/design/assets/mockup/navbar_navbar+dropdown on notifications.png)
+![mockup](https://raw.githubusercontent.com/jeguberman/ultragram/master/design/assets/mockup/navbar_navbar%2Bdropdown%20on%20notifications.png)
 
 Signin/signup
-![mockup](ultragram/design/assets/mockup/signin_signup.png)
+![mockup](https://raw.githubusercontent.com/jeguberman/ultragram/master/design/assets/mockup/signin_signup.png)
 
 userpage
-![mockup](ultragram/design/assets/mockup/userpage.png)
+![mockup](https://raw.githubusercontent.com/jeguberman/ultragram/master/design/assets/mockup/userpage.png)
 
 single image view
-![mockup](ultragram/design/assets/mockup/single image component.png)
+![mockup](https://raw.githubusercontent.com/jeguberman/ultragram/master/design/assets/mockup/single%20image%20component.png)
 
 
 
