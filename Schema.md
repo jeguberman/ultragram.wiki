@@ -1,5 +1,9 @@
 //Uncertain how to make a table??
 
+| column    | type     |details
+| :------------- | :------------- |:------------- |
+| id      | int      |null-false, primary key|
+
 ##Users
 
 id: int null-false primary 
