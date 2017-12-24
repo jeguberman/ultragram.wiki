@@ -77,5 +77,7 @@
 
 
 user_id references users
+
 image_id references images
+
 comment_id references comments (might not be necessary)
