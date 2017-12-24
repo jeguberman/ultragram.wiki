@@ -15,6 +15,7 @@
 | id      | int      |null-false, primary key|
 
 ##Users
+
 | Column             | Type    | Allow_Null | Details         |
 |--------------------|---------|------------|-----------------|
 | id                 | integer | false      | primary_key     |
