@@ -15,10 +15,16 @@
 | id      | int      |null-false, primary key|
 
 ##Users
-|title1|title2
-|:-------------|:-|
-|key|val|
-
+| Column             | Type    | Allow_Null | Details         |
+|--------------------|---------|------------|-----------------|
+| id                 | integer | false      | primary_key     |
+| username           | string  | false      | indexed         |
+| password_digest    | string  | false      |                 |
+| email              | string  | false      | unique, indexed |
+| session_token      | string  | false      | unique, indexed |
+| profile_picture_id | integer | false      | foreign_key     |
+| personal_statement | string  | true       |                 |
+| location           | string  | true       |                 |
 id: int null-false primary 
 
 username: string null-false indexed
