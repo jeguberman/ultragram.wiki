@@ -1,230 +1,230 @@
-Functional Component Hierarchy
+* Functional Component Hierarchy
 
-Root
+* Root
 
-  App
+*   App
 
-    NavBar
+*     NavBar
 
-    MainPage
+*     MainPage
 
-    Footer
+*     Footer
 
 
 
-NavBar
+* NavBar
 
-  Components:
+*   Components:
 
-    nav-branding:
+*     nav-branding:
 
-      App Icon
+*       App Icon
 
-      UltraGram Logo
+*       UltraGram Logo
 
-    nav-Search-Bar
+*     nav-Search-Bar
 
-    nav-userTools
+*     nav-userTools
 
-      compass to discover people (not implemented)
+*       compass to discover people (not implemented)
 
-      heart to notifications-list
+*       heart to notifications-list
 
-        notification list items (not implemented)
+*         notification list items (not implemented)
 
-      user_page
+*       user_page
 
 
 
-Login Page
+* Login Page
 
-  central-container
+*   central-container
 
-    image
+*     image
 
-    login-container
+*     login-container
 
-      Logo
+*       Logo
 
-      login form
+*       login form
 
-        username
+*         username
 
-        password
+*         password
 
-        "login" button
+*         "login" button
 
-      sign_up button
+*       sign_up button
 
-    sign-up cntainer
+*     sign-up cntainer
 
-      logo
+*       logo
 
-      signup form
+*       signup form
 
-        email
+*         email
 
-        username
+*         username
 
-        password
+*         password
 
-        login button
+*         login button
 
-      sign up button
+*       sign up button
 
 
 
 
 
-User Page
+* User Page
 
-  user-info-block
+*   user-info-block
 
-    profile-picture
+*     profile-picture
 
-    user-info-text
+*     user-info-text
 
-      user-nav
+*       user-nav
 
-        username
+*         username
 
-        context-action-A
+*         context-action-A
 
-        context-action-B
+*         context-action-B
 
-      stats
+*       stats
 
-        x-posts
+*         x-posts
 
-        y-followers
+*         y-followers
 
-        z-following
+*         z-following
 
-      personal message
+*       personal message
 
-  Images(UL)
+*   Images(UL)
 
-    Row(UL)
+*     Row(UL)
 
-      Image
+*       Image
 
-      Image
+*       Image
 
-      image
+*       image
 
-    Row(UL)
+*     Row(UL)
 
-      Image
+*       Image
 
-      Image
+*       Image
 
-      image
+*       image
 
 
 
-  Notes on User Page
+*   Notes on User Page
 
-    -context actions are dependent on whether or not the user is logged in
+*     -context actions are dependent on whether or not the user is logged in
 
-    if current_user === user_page_id
+*     if current_user === user_page_id
 
-      context Action A = "edit profile"
+*       context Action A = "edit profile"
 
-      context action B = settings
+*       context action B = settings
 
-    else
+*     else
 
-      context action A = follow button
+*       context action A = follow button
 
-      context action B = report/block
+*       context action B = report/block
 
-    end
+*     end
 
 
 
 
 
-Image View
+* Image View
 
-  Image
+*   Image
 
-    from images slice
+*     from images slice
 
-  Social-Block
+*   Social-Block
 
-    comments-block(UL)
+*     comments-block(UL)
 
-      image caption
+*       image caption
 
-        from images slice
+*         from images slice
 
 
 
-      comment
+*       comment
 
-        commenter name
+*         commenter name
 
-          from comments slice
+*           from comments slice
 
-        body
+*         body
 
-          from comments slice
+*           from comments slice
 
-        comment likes
+*         comment likes
 
-          from comment slice
+*           from comment slice
 
 
 
-      comment
+*       comment
 
-        commenter
+*         commenter
 
-          from comments slice
+*           from comments slice
 
-        body
+*         body
 
-          from comments slice
+*           from comments slice
 
-        comment Likes
+*         comment Likes
 
-          from comment slice
+*           from comment slice
 
 
 
-    like-block
+*     like-block
 
-      badges
+*       badges
 
-        like button
+*         like button
 
-        comment button
+*         comment button
 
-      like count
+*       like count
 
-        from images slice
+*         from images slice
 
-    elapse_time
+*     elapse_time
 
-      from images slice
+*       from images slice
 
-    input comment
+*     input comment
 
 
 
-  author_info
+*   author_info
 
-    author_image
+*     author_image
 
-      from users slice with image id
+*       from users slice with image id
 
-    author_username
+*     author_username
 
-      from users slice with image id
+*       from users slice with image id
 
-    current_user following author?
+*     current_user following author?
 
-      from users slice with current user id and image id
+*       from users slice with current user id and image id
 
 
 
@@ -234,57 +234,57 @@ Image View
 
 
 
-Feed
+* Feed
 
-  image-block
+*   image-block
 
-    author-block
+*     author-block
 
-      author_profile_picture
+*       author_profile_picture
 
-      author author_username
+*       author author_username
 
-    image
+*     image
 
-    social-block
+*     social-block
 
-      badges
+*       badges
 
-        like button
+*         like button
 
-        comment button
+*         comment button
 
-      x likes
+*       x likes
 
-      time_since_post
+*       time_since_post
 
-      add_a_comment
+*       add_a_comment
 
-  sidebar
+*   sidebar
 
-    userblock
+*     userblock
 
-      userimage
+*       userimage
 
-      username
+*       username
 
-    stories
+*     stories
 
-      header
+*       header
 
-        stories
+*         stories
 
-        "watch all"
+*         "watch all"
 
-      stories-list
+*       stories-list
 
-        story
+*         story
 
-          authorpic
+*           authorpic
 
-          author_username
+*           author_username
 
-          elapsed time
+*           elapsed time
 
 
 
