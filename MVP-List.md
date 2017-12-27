@@ -42,8 +42,8 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-## Specifications on photo views
-#individual photo view
+# Specifications on photo views
+## individual photo view
   * photo view has the author's name, the image, the image caption, list of the most recent comments and their authors, a like count, a comment count, like and comment buttons, a comment text field form, and an elapsed time element, which measures how much time has passed since the author posted the image.
   * double clicking on the image will also like the photograph, accompanied by a pulsing heart animation overlaying the image for about 1/4 of a second.
   * Double clicking on the image shall NOT unlike the image, though the "you liked this image" animation of a pulsing heart shape shall still be rendered.
@@ -51,14 +51,14 @@
   * a users name in the comments section shall hyperlink to that user's profile page.
   * the author's username shall be accompanied by a rectangular "Following" badge if the current user is following the author.
 
-# The Feed
+## The Feed
   * The feed is the defacto "front page" for logged in users, and in fact if the user is logged in, "/" shall redirect to "/feed", or, with Circle TA's permission, "/feed" shall redirect to "/".
   * The Feed is essentially a single list. The list items are the most recent posts by other users on the current_user's followING list.
   * The list items more closely resemble the photo views themselves except for some slight restructuring of the subelements. Authorname and comments shall appear below the photograph instead of to the side.
   * further more, comments shall initially be truncated to the n most recent comments. Users shall be able to click on a "see more comments" button to see more comments.
 
 
-# The User Page
+## The User Page
   * A user's profile page includes a grid style list of thumbnails of the user's posts, sorted chronologically
   * The thumbnails are listed in rows of three
   * The thumbnails contain no details. On hover, the thumbnails darken slightly, and present a count for the number of likes and the number of comments the photos have.
