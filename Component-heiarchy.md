@@ -1,68 +1,68 @@
-# Functional Component Hierarchy
-* Root
-  * App
-    * NavBar
-    * MainPage
-    * Footer
+Functional Component Hierarchy
+Root
+  App
+    NavBar
+    MainPage
+    Footer
 
-* NavBar
-  * Components:
-    * nav-branding:
-      * App Icon
-      * UltraGram Logo
-    * nav-Search-Bar
-    * nav-userTools
-      * compass to discover people
-      * heart to notifications-list
-        * notification list items
-      * user_page
+NavBar
+  Components:
+    nav-branding:
+      App Icon
+      UltraGram Logo
+    nav-Search-Bar
+    nav-userTools
+      compass to discover people (not implemented)
+      heart to notifications-list
+        notification list items (not implemented)
+      user_page
 
-* Login Page
-  * central-container
-    * image
-    * login-container
-      * Logo
-      * login form
-        * username
-        * password
-        * "login" button
-      * sign_up button
-    * sign-up cntainer
-      * logo
-      * signup form
-        * email
-        * username
-        * password
-        * login button
-      * sign up button
+Login Page
+  central-container
+    image
+    login-container
+      Logo
+      login form
+        username
+        password
+        "login" button
+      sign_up button
+    sign-up cntainer
+      logo
+      signup form
+        email
+        username
+        password
+        login button
+      sign up button
 
 
-* User Page
-  * user-info-block
-    * profile-picture
-    * user-info-text
-      * user-nav
-        * username
-        * context-action-A
-        * context-action-B
-      * stats
-        * x-posts
-        * y-followers
-        * z-following
-      * personal message
-  * Images(UL)
-    * Row(UL)
-      * Image
-      * Image
-      * image
-    * Row(UL)
-      * Image
-      * Image
-      * image
+User Page
+  user-info-block
+    profile-picture
+    user-info-text
+      user-nav
+        username
+        context-action-A
+        context-action-B
+      stats
+        x-posts
+        y-followers
+        z-following
+      personal message
+  Images(UL)
+    Row(UL)
+      Image
+      Image
+      image
+    Row(UL)
+      Image
+      Image
+      image
 
   Notes on User Page
     -context actions are dependent on whether or not the user is logged in
-    if current_user=== user_page_id
+    if current_user === user_page_id
       context Action A = "edit profile"
       context action B = settings
     else
@@ -71,50 +71,74 @@
     end
 
 
-* Image-view
-  * Image
-  * Social-Block
-    * author_info
-      * author_image
-      * author_username
-      * current_user following author?
-    * comments(UL)
-      * comment
-        * commenter
-        * body
-      * comment
-        * commenter
-        * body
-    * like-block
-      * badges
-        * like button
-        * comment button
-      * View-count
-    * input comment
+Image View
+  Image
+    from images slice
+  Social-Block
+    comments-block(UL)
+      image caption
+        from images slice
 
-* Feed
-  * image-block
-    * author-block
-      * author_profile_picture
-      * author author_username
-    * image
-    * social-block
-      * badges
-        * like button
-        * comment button
-      * x likes
-      * time_since_post
-      * add_a_comment
-  * sidebar
-    * userblock
-      * userimage
-      * username
-    * stories
-      * header
-        * stories
-        * "watch all"
-      * stories-list
-        * story
-          * authorpic
-          * author_username
-          * elapsed time
+      comment
+        commenter name
+          from comments slice
+        body
+          from comments slice
+        comment likes
+          from comment slice
+
+      comment
+        commenter
+          from comments slice
+        body
+          from comments slice
+        comment Likes
+          from comment slice
+
+    like-block
+      badges
+        like button
+        comment button
+      like count
+        from images slice
+    elapse_time
+      from images slice
+    input comment
+
+  author_info
+    author_image
+      from users slice with image id
+    author_username
+      from users slice with image id
+    current_user following author?
+      from users slice with current user id and image id
+
+
+
+
+Feed
+  image-block
+    author-block
+      author_profile_picture
+      author author_username
+    image
+    social-block
+      badges
+        like button
+        comment button
+      x likes
+      time_since_post
+      add_a_comment
+  sidebar
+    userblock
+      userimage
+      username
+    stories
+      header
+        stories
+        "watch all"
+      stories-list
+        story
+          authorpic
+          author_username
+          elapsed time
