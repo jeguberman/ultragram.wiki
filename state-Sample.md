@@ -84,11 +84,7 @@
    }
 
     session: {
-      current_user: {
         current_user_id: 3,
-
-
-      }
     }
 
   }
