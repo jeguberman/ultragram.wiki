@@ -115,18 +115,10 @@
 
 
 ### Feed
-  * image-block
+  * image-block (copied from image view)
     * author-block
-      * author_profile_picture
-      * author author_username
     * image
     * social-block
-      * badges
-        * like button
-        * comment button
-      * x likes
-      * time_since_post
-      * add_a_comment
   * sidebar
     * userblock
       * userimage
